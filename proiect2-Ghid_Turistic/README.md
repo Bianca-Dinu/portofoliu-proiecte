@@ -9,17 +9,19 @@ Structura bazei de date
 
 Baza de date conține două tabele:
 atractii – include denumirea obiectivelor turistice, județul, categoria, ratingul, prețul, imaginea și descrierea.
-
 judete – conține abrevierea județului și informații necesare pentru reprezentarea sa grafică.
+
 
 Relația dintre tabele
 
 Tabelele sunt corelate prin intermediul codului județului: atractii. Judet corespunde 
 câmpului judete.Nume.
 
+
 Categorii de atracții
 
 Atracțiile sunt structurate pe categorii precum: Istoric, Natură, Cultură, Religios și Agrement.
+
 
 Utilizare
 
